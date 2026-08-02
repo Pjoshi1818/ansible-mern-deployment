@@ -1,0 +1,27 @@
+---
+# Node.js Repository
+node_repo_setup_url: "https://rpm.nodesource.com/setup_20.x"
+
+# Optional: EPEL Repository
+epel_repo_url: "https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm"
+
+# Application
+app_repo: "https://github.com/riteshpatidar08/Society-management-System.git"
+app_dir: "/var/www/society-app"
+
+# Domain
+domain_name: "devopstool.shop"
+domain_www: "www.devopstool.shop"
+client_url: "https://{{ domain_name }}"
+
+# MongoDB
+mongodb_uri: "mongodb://127.0.0.1:27017/society_db"
+
+# JWT
+jwt_expires_in: "7d"
+
+# SMTP
+smtp_host: "smtp.gmail.com"
+smtp_port: 587
+smtp_user: "youremail@gmail.com"
+smtp_password: "b*** **** **** ivac"
