@@ -261,5 +261,6 @@ https://github.com/Pjoshi1818/ansible-mern-deployment
 
 Computer Science Student | RHCSA Certified | MERN Stack Developer | Aspiring DevOps Engineer
 
-GitHub: https://github.com/Pjoshi1818
-LinkedIn: *(Add your LinkedIn profile here)*
+- GitHub: [Pjoshi1818](https://github.com/Pjoshi1818)
+- LinkedIn: [Pankaj Joshi](https://linkedin.com/in/pankaj-joshi-684335299)
+
